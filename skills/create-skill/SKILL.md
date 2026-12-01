@@ -9,7 +9,7 @@ description: >
   Agent Skill.
 license: Apache-2.0
 metadata:
-  author: MdShohanurRahman
+  author: Shohanur Rahman
   version: "1.0"
 ---
 

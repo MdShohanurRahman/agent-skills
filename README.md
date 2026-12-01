@@ -51,9 +51,20 @@ Progressive disclosure keeps context lean: metadata for discovery, the body when
 
 ## Catalog
 
-| Skill | Summary |
-| --- | --- |
-| [create-skill](skills/create-skill/) | Author standards-compliant Agent Skills: naming, discovery descriptions, `SKILL.md` structure, progressive disclosure, optional resource layout, and validation. |
+<table>
+  <thead>
+    <tr>
+      <th style="min-width: 10rem; white-space: nowrap;">Skill</th>
+      <th>Summary</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="min-width: 10rem; white-space: nowrap;"><a href="skills/create-skill/"><code>create-skill</code></a></td>
+      <td>Author standards-compliant Agent Skills: naming, discovery descriptions, <code>SKILL.md</code> structure, progressive disclosure, optional resource layout, and validation.</td>
+    </tr>
+  </tbody>
+</table>
 
 More skills will be listed here as the collection grows.
 
