@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Recipe Card</title>
+  <style>
+    :root {
+      --ink: #1a1a1a;
+      --muted: #555;
+      --rule: #ccc;
+      --paper: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 1.5rem;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.45;
+      max-width: 40rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin: 0 0 0.5rem;
+      font-weight: 700;
+    }
+    .meta {
+      display: grid;
+      grid-template-columns: 8rem 1fr;
+      gap: 0.25rem 0.75rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--rule);
+    }
+    .meta strong { color: var(--ink); font-weight: 600; }
+    h2 {
+      font-size: 1.1rem;
+      margin: 1.25rem 0 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    ul, ol { margin: 0.25rem 0 0; padding-left: 1.25rem; }
+    li { margin: 0.35rem 0; }
+    .notes {
+      margin-top: 1.25rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    footer {
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @media print {
+      body { padding: 0; max-width: none; }
+      footer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <h1><!-- DISH_NAME -->Dish Name</h1>
+  <div class="meta">
+    <strong>Cuisine</strong><span><!-- CUISINE -->Cuisine</span>
+    <strong>Servings</strong><span><!-- SERVINGS -->4</span>
+    <strong>Total time</strong><span><!-- TOTAL_TIME -->30 min (active 20 min)</span>
+    <strong>Difficulty</strong><span><!-- DIFFICULTY -->easy</span>
+    <strong>Allergens</strong><span><!-- ALLERGENS -->none obvious</span>
+  </div>
+
+  <h2>Ingredients</h2>
+  <ul>
+    <li><!-- ingredient -->400 g main protein or veg</li>
+    <li><!-- ingredient -->1 large onion</li>
+    <li><!-- ingredient -->2 tbsp oil</li>
+  </ul>
+
+  <h2>Steps</h2>
+  <ol>
+    <li><!-- step -->Prep ingredients.</li>
+    <li><!-- step -->Cook aromatics.</li>
+    <li><!-- step -->Finish and season to taste.</li>
+  </ol>
+
+  <div class="notes">
+    <strong>Notes:</strong>
+    <!-- NOTE -->Make-ahead, storage, or serving tip.
+  </div>
+
+  <footer>Printable template from the recipe-card Agent Skill. Replace placeholders before printing.</footer>
+</body>
+</html>
