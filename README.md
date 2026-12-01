@@ -67,6 +67,10 @@ Progressive disclosure keeps context lean: metadata for discovery, the body when
       <td style="min-width: 10rem; white-space: nowrap;"><a href="skills/baby-storyteller/"><code>baby-storyteller</code></a></td>
       <td>Tell one short, gentle story a parent can read aloud to a baby or toddler at bedtime or story time: simple words, soft senses, and an offer of another story or a new theme.</td>
     </tr>
+    <tr>
+      <td style="min-width: 10rem; white-space: nowrap;"><a href="skills/recipe-card/"><code>recipe-card</code></a></td>
+      <td>Create one clear, cookable recipe card with ingredients, steps, timing, and servings; scale portions or build a shopping list with bundled scripts when asked.</td>
+    </tr>
   </tbody>
 </table>
 
