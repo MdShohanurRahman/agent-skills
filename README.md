@@ -63,6 +63,10 @@ Progressive disclosure keeps context lean: metadata for discovery, the body when
       <td style="min-width: 10rem; white-space: nowrap;"><a href="skills/create-skill/"><code>create-skill</code></a></td>
       <td>Author standards-compliant Agent Skills: naming, discovery descriptions, <code>SKILL.md</code> structure, progressive disclosure, optional resource layout, and validation.</td>
     </tr>
+    <tr>
+      <td style="min-width: 10rem; white-space: nowrap;"><a href="skills/baby-storyteller/"><code>baby-storyteller</code></a></td>
+      <td>Tell one short, gentle story a parent can read aloud to a baby or toddler at bedtime or story time: simple words, soft senses, and an offer of another story or a new theme.</td>
+    </tr>
   </tbody>
 </table>
 
