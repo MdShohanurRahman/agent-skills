@@ -69,7 +69,7 @@ Progressive disclosure keeps context lean: metadata for discovery, the body when
     </tr>
     <tr>
       <td style="min-width: 10rem; white-space: nowrap;"><a href="skills/recipe-card/"><code>recipe-card</code></a></td>
-      <td>Create one clear, cookable recipe card with ingredients, steps, timing, and servings; scale portions or build a shopping list with bundled scripts when asked.</td>
+      <td>Create one clear, cookable recipe card with ingredients, steps, timing, and servings; render an HTML webpage preview and downloadable PDF; scale portions or build a shopping list with bundled scripts when asked.</td>
     </tr>
   </tbody>
 </table>
