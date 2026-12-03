@@ -7,6 +7,7 @@
 | **Total time** | {{TOTAL_TIME}} (active {{ACTIVE_TIME}}) |
 | **Difficulty** | {{DIFFICULTY}} |
 | **Allergens** | {{ALLERGENS}} |
+| **Author** | Shohanur Rahman |
 
 ---
 
@@ -36,4 +37,4 @@
 
 ---
 
-*Card generated with the `recipe-card` Agent Skill. Print or save as PDF from your editor.*
+*Card by Shohanur Rahman · Prefer the HTML/PDF output from `scripts/render_recipe_card.py` for a printable webpage.*
